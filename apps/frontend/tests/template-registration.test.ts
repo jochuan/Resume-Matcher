@@ -15,6 +15,7 @@ describe('template registration', () => {
     expect(ids).toEqual(
       expect.arrayContaining<TemplateType>([
         'swiss-single',
+        'swiss-single-compact-skills',
         'swiss-two-column',
         'modern',
         'modern-two-column',
@@ -26,7 +27,7 @@ describe('template registration', () => {
         'deedy',
       ])
     );
-    expect(ids).toHaveLength(10);
+    expect(ids).toHaveLength(11);
 
     for (const opt of TEMPLATE_OPTIONS) {
       expect(opt.name.length).toBeGreaterThan(0);

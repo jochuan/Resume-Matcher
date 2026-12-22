@@ -1,3 +1,4 @@
+export { ResumeSingleColumnCustom } from './resume-single-column-custom';
 export { ResumeSingleColumn } from './resume-single-column';
 export { ResumeTwoColumn } from './resume-two-column';
 export { ResumeModern } from './resume-modern';
