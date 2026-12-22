@@ -2,6 +2,7 @@ import React from 'react';
 import dynamic from 'next/dynamic';
 // The default template ships with the page, so it server-renders and paints at once.
 import { ResumeSingleColumn } from '@/components/resume/resume-single-column';
+import { ResumeSingleColumnCustom } from '@/components/resume/resume-single-column-custom';
 import {
   type TemplateSettings,
   type TemplateType,
@@ -300,6 +301,15 @@ const Resume: React.FC<ResumeProps> = ({
     >
       {mergedSettings.template === 'swiss-single' && (
         <ResumeSingleColumn
+          earlierExperienceLabel={sectionHeadings?.earlierExperience}
+          data={resumeData}
+          photo={photo}
+          showContactIcons={mergedSettings.showContactIcons}
+          additionalSectionLabels={additionalSectionLabels}
+        />
+      )}
+      {mergedSettings.template === 'swiss-single-compact-skills' && (
+        <ResumeSingleColumnCustom
           earlierExperienceLabel={sectionHeadings?.earlierExperience}
           data={resumeData}
           photo={photo}

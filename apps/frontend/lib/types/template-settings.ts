@@ -7,6 +7,7 @@
 
 export type TemplateType =
   | 'swiss-single'
+  | 'swiss-single-compact-skills'
   | 'swiss-two-column'
   | 'modern'
   | 'modern-two-column'
@@ -56,6 +57,7 @@ export type ListStyleSettings = Record<ListRow, ListStyle>;
 /** Templates whose project links the link style changes. */
 export const LINK_STYLE_TEMPLATES: ReadonlySet<TemplateType> = new Set([
   'swiss-single',
+  'swiss-single-compact-skills',
   'swiss-two-column',
   'modern',
   'modern-two-column',
@@ -68,6 +70,7 @@ export const LINK_STYLE_TEMPLATES: ReadonlySet<TemplateType> = new Set([
 /** The rows each template draws as pills, so the pill-or-comma choice changes them. */
 export const LIST_STYLE_ROWS: Partial<Record<TemplateType, readonly ListRow[]>> = {
   'swiss-single': LIST_ROWS,
+  'swiss-single-compact-skills': LIST_ROWS,
   modern: LIST_ROWS,
   'swiss-two-column': ['skills'],
   'modern-two-column': ['skills'],
@@ -325,6 +328,11 @@ export const TEMPLATE_OPTIONS: TemplateInfo[] = [
     id: 'swiss-single',
     name: 'Single Column',
     description: 'Traditional full-width layout with maximum content density',
+  },
+  {
+    id: 'swiss-single-compact-skills',
+    name: 'Single Column Compact Skills',
+    description: 'Single-column layout with compact, categorized technical skills',
   },
   {
     id: 'swiss-two-column',
